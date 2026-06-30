@@ -1,0 +1,28 @@
+chat:
+  # %1$s = 표시 이름, %2$s = 메시지
+  format: '&7%1$s &8» &f%2$s'
+
+join-message:
+  enabled: true
+  format: '&a%display_name%님이 접속했습니다.'
+
+quit-message:
+  enabled: true
+  format: '&c%display_name%님이 퇴장했습니다.'
+
+name-format:
+  title-wrapper: '&6[%title%]&r '
+  nickname-color: '&f'
+  fallback-name-color: '&f'
+  tab-format: '%title%%nickname%'
+  nametag-prefix-format: '%title%'
+  nametag-suffix-format: ''
+
+limits:
+  nickname-max-length: 16
+  title-max-length: 16
+
+examples:
+  note: '아래 examples 섹션은 참고용이며 실제로 읽히지 않습니다.'
+  nickname-command: '/닉네임 설정 Notch 운영자노치'
+  title-command: '/칭호 설정 Notch 관리자'

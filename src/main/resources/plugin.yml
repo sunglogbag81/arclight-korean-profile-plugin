@@ -1,0 +1,29 @@
+name: ArclightKoreanProfile
+version: ${project.version}
+main: io.github.sunglogbag81.koreanprofile.KoreanProfilePlugin
+api-version: '1.20'
+author: sunglogbag81
+description: Arclight 1.20.1용 한글 닉네임/칭호 플러그인
+commands:
+  프로필:
+    description: 프로필 정보를 확인하거나 리로드합니다.
+    usage: /프로필 <보기|리로드> [플레이어]
+    aliases: [profile]
+  닉네임:
+    description: 한글 닉네임을 설정하거나 초기화합니다.
+    usage: /닉네임 <설정|초기화> <플레이어> [닉네임]
+    aliases: [nickname, nick]
+  칭호:
+    description: 칭호를 설정하거나 초기화합니다.
+    usage: /칭호 <설정|초기화> <플레이어> [칭호]
+    aliases: [title]
+permissions:
+  koreanprofile.use:
+    description: 프로필 보기 명령을 사용할 수 있습니다.
+    default: true
+  koreanprofile.admin:
+    description: 닉네임/칭호 변경과 리로드를 사용할 수 있습니다.
+    default: op
+  koreanprofile.reload:
+    description: 설정을 리로드할 수 있습니다.
+    default: op
