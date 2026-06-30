@@ -81,8 +81,20 @@ public final class ProfileFormatter {
         if (title == null || title.isBlank()) {
             return "";
         }
+
         String wrapper = plugin.getConfig().getString("name-format.title-wrapper", "[%title%] ");
-        return colorize(wrapper.replace("%title%", title));
+        int marker = wrapper.indexOf("%title%");
+        if (marker < 0) {
+            return colorize(wrapper);
+        }
+
+        String prefixRaw = wrapper.substring(0, marker);
+        String suffixRaw = wrapper.substring(marker + "%title%".length());
+
+        String prefixColored = colorize(prefixRaw);
+        String titleColored = colorize(title);
+        String suffixColored = colorize(ChatColor.getLastColors(prefixColored) + suffixRaw);
+        return prefixColored + titleColored + suffixColored;
     }
 
     private String resolveNickname(Player player, PlayerProfile profile) {
